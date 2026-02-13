@@ -1,0 +1,33 @@
+{
+  "name": "quikhubv1-app",
+  "version": "1.0.0",
+  "description": "Background service for QuikHubv1",
+  "bin": "main.js",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "build:exe": "pkg . --targets node18-win-x64 --output ..\\QuikHubv1.exe"
+  },
+  "author": "QuikHubv1",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "unzipper": "^0.10.14"
+  },
+  "optionalDependencies": {
+    "node-hide-console-window": "^2.2.0"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "pkg": {
+    "scripts": [
+      "main.js"
+    ],
+    "targets": [
+      "node18-win-x64"
+    ],
+    "outputPath": ".."
+  }
+}

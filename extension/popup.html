@@ -1,0 +1,85 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>QuikHubv1</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 10px 12px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #0d1117;
+        color: #c9d1d9;
+        min-width: 260px;
+      }
+      .title {
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 6px;
+        color: #e6edf3;
+      }
+      .status {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 12px;
+        margin-bottom: 10px;
+      }
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        display: inline-block;
+      }
+      .connected {
+        background: #3fb950;
+      }
+      .disconnected {
+        background: #f85149;
+      }
+      .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        margin-bottom: 8px;
+      }
+      button {
+        border-radius: 6px;
+        border: 1px solid #30363d;
+        background: #21262d;
+        color: #e6edf3;
+        padding: 6px 10px;
+        font-size: 12px;
+        cursor: pointer;
+        text-align: left;
+      }
+      button:hover {
+        background: #30363d;
+        border-color: #58a6ff;
+      }
+      .help {
+        font-size: 11px;
+        color: #6e7681;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="title">QuikHubv1</div>
+    <div class="status">
+      <span class="dot disconnected" id="status-dot"></span>
+      <span id="status-text">Checking app status…</span>
+    </div>
+    <div class="buttons">
+      <button id="popup-download">Download ZIP</button>
+      <button id="popup-open">Open in IDE</button>
+      <button id="popup-download-open">Download &amp; Open</button>
+    </div>
+    <div class="buttons">
+      <button id="show-sidebar">Show sidebar</button>
+      <button id="hide-sidebar">Hide sidebar</button>
+      <button id="reset-sidebar">Reset sidebar state</button>
+    </div>
+    <div class="help">Run the desktop app to enable IDE features.</div>
+    <script src="popup.js"></script>
+  </body>
+</html>

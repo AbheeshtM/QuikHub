@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Builds
+dist/
+build/
+*.exe
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
